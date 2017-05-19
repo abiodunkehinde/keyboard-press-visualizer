@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Key Press</title>
+  <style>
+    body { background: #000; color: #0f0; height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; margin: 0; font-family: monospace; font-size: 2em; }
+    .key { width: 80px; height: 80px; background: #111; border: 3px solid #0f0; border-radius: 12px; display: flex; justify-content: center; align-items: center; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <p>Press any key</p>
+  <div class="key" id="keyDisplay">-</div>
+  <script>
+    document.addEventListener('keydown', (e) => {
+      document.getElementById('keyDisplay').textContent = e.key.toUpperCase();
+    });
+  </script>
+</body>
+</html>
